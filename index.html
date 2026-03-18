@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modern Developer Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="topMessage"></div>
+<header class="hero">
+  <div class="hero-content">
+    <h1>Hi, I'm <span>Tanusha</span> 👋</h1>
+    <p>Frontend Developer | UI Designer</p>
+    <button id="viewWorkBtn" type="button">View My Work</button>
+  </div>
+ <img 
+    src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d"
+    alt="Developer Image"
+    class="hero-img">
+</header>
+<nav>
+  <a href="#about">About</a>
+  <a href="#projects">Projects</a>
+  <a href="#todo">To-Do</a>
+  <a href="#contact">Contact</a>
+</nav>
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+    I am a creative web developer skilled in HTML, CSS, and JavaScript.
+    I build responsive and modern websites.
+  </p>
+</section>
+<section id="projects">
+  <h2>My Projects</h2>
+
+  <div class="controls">
+    <label for="filterSelect">Filter:</label>
+    <select id="filterSelect">
+      <option value="all">All</option>
+      <option value="web">Web</option>
+      <option value="app">App</option>
+    </select>
+
+    <label for="sortSelect">Sort:</label>
+    <select id="sortSelect">
+      <option value="default">Default</option>
+      <option value="rating">Top Rated</option>
+    </select>
+  </div>
+
+  <div id="projectList" class="grid"></div>
+</section>
+<section id="todo">
+  <h2>Task Manager</h2>
+
+  <div class="todo-box">
+    <input type="text" id="taskInput" placeholder="Enter task">
+    <button type="button" onclick="addTask()">Add</button>
+  </div>
+
+  <ul id="taskList"></ul>
+</section>
+<section id="contact">
+  <h2>Contact Me</h2>
+
+  <div class="contact-form">
+    <input type="text" id="name" placeholder="Your Name" required>
+    <input type="email" id="email" placeholder="Your Email" required>
+    <textarea id="message" placeholder="Your Message" required></textarea>
+
+    <button type="button" onclick="sendMessage()">Send Message</button>
+  </div>
+</section>
+<footer>
+  <p>© 2026 Tanusha Portfolio</p>
+</footer>
+<script src="script.js"></script>
+<script>
+  document.getElementById("viewWorkBtn").addEventListener("click", function () {
+    document.getElementById("projects").scrollIntoView({ behavior: "smooth" });
+  });
+</script>
+
+</body>
+</html>
